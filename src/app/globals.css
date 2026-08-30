@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Palette ATLAS CONSTRUCTION — corporate / BTP */
+  --color-ink-950: #0b0b0c;
+  --color-ink-900: #101012;
+  --color-ink-800: #18181b;
+  --color-ink-700: #27272c;
+  --color-ink-600: #3f3f46;
+  --color-ink-550: #46464e;
+  --color-ink-500: #51515a;
+  --color-ink-450: #6b6b76;
+  --color-ink-400: #7e7e8a;
+  --color-ink-300: #a8a8b2;
+  --color-ink-200: #e0e0e5;
+  --color-ink-100: #f1f1f3;
+  --color-ink-50: #f8f8f9;
+
+  /* Couleur d'accent — ajustez selon le logo du client */
+  --color-accent-300: #fbc063;
+  --color-accent-400: #f5a623;
+  --color-accent: #d97706;
+  --color-accent-600: #c05e00;
+  --color-accent-700: #9a4c00;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0b0b0c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: #ffffff;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+}
+
+@keyframes ken-burns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate(-1.5%, -1.5%);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
