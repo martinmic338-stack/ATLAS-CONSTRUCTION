@@ -4,10 +4,13 @@ import TrustSection, { StatsBand } from "@/components/TrustSection";
 import AboutSection from "@/components/AboutSection";
 import ServiceGrid from "@/components/ServiceGrid";
 import SectionHeading from "@/components/SectionHeading";
+import MetierSection from "@/components/MetierSection";
 import ValuesSection from "@/components/ValuesSection";
+import ProcessSection from "@/components/ProcessSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import CTASection from "@/components/CTASection";
 import { whatsappLink, waMessages } from "@/lib/whatsapp";
+import { showStats } from "@/lib/company";
 import { getDictionary } from "@/lib/dictionaries";
 import { getPath } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
@@ -21,7 +24,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
     <>
       <Hero />
       <TrustSection />
-      <StatsBand />
+      {showStats && <StatsBand />}
 
       <AboutSection
         eyebrow={intro.eyebrow}
@@ -36,7 +39,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
           href={whatsappLink(waMessages.projet)}
           target="_blank"
           rel="noopener noreferrer"
-          className="group inline-flex items-center gap-2 rounded-sm bg-ink-950 px-7 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-accent"
+          className="group inline-flex items-center gap-2 bg-accent px-7 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-accent-600"
         >
           {dict.intro.cta}
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
@@ -64,7 +67,11 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      <MetierSection />
+
       <ValuesSection />
+
+      <ProcessSection />
 
       <ProjectsSection />
 

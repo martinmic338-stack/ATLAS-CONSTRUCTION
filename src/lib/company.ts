@@ -43,6 +43,12 @@ export const stats = [
 ] as const;
 
 /**
+ * Affiche ou non les statistiques (années / projets / employés) sur l'accueil.
+ * Mettre à `true` UNIQUEMENT une fois les valeurs confirmées par le client.
+ */
+export const showStats = false;
+
+/**
  * URL de base du site (canonical, sitemap, Open Graph…).
  * À remplacer par le domaine définitif avant mise en production.
  */

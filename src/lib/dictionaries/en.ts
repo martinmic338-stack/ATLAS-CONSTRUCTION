@@ -22,7 +22,7 @@ const en: Dictionary = {
     services: "Our Services",
     about: "About Us",
     contact: "Contact",
-    requestQuote: "Request a quote",
+    requestQuote: "Talk about my project",
     openMenu: "Open menu",
     call: "Call",
   },

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
 import Logo from "@/components/Logo";
 import MobileMenu from "@/components/MobileMenu";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
@@ -89,9 +89,10 @@ export default function Navbar() {
               href={whatsappLink(waMessages.devis)}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden rounded-sm bg-accent px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-sm transition-all hover:bg-accent-600 hover:shadow-md md:inline-flex"
+              className="group hidden items-center gap-2 bg-accent px-5 py-2.5 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-sm transition-all hover:bg-accent-600 hover:shadow-md md:inline-flex"
             >
               {dict.nav.requestQuote}
+              <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
             </a>
             <button
               type="button"

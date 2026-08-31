@@ -36,7 +36,7 @@ export default function ServicesPage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="bg-ink-50/60 py-20 md:py-24">
+      <section className="bg-paper py-20 md:py-28">
         <div className="container-site">
           <ServiceGrid />
         </div>
@@ -44,15 +44,20 @@ export default function ServicesPage({ locale }: { locale: Locale }) {
 
       <section className="border-y border-ink-100 bg-white py-16">
         <div className="container-site grid items-center gap-8 md:grid-cols-[1.5fr_1fr]">
-          <p className="max-w-2xl font-mono text-xs uppercase leading-relaxed tracking-[0.18em] text-ink-500">
-            {note.text}
-          </p>
+          <div>
+            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent">
+              {dict.hero.detailLine}
+            </p>
+            <p className="max-w-2xl text-base leading-relaxed text-ink-600 md:text-lg">
+              {note.text}
+            </p>
+          </div>
           <div className="flex justify-start md:justify-end">
             <a
               href={whatsappLink(waMessages.services)}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-sm bg-accent px-8 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-accent-600"
+              className="group inline-flex items-center gap-2 bg-accent px-8 py-4 text-sm font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-accent-600"
             >
               {note.cta}
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

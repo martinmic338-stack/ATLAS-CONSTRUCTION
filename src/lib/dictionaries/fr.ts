@@ -21,7 +21,7 @@ const fr: Dictionary = {
     services: "Nos Services",
     about: "À Propos",
     contact: "Contact",
-    requestQuote: "Demander un devis",
+    requestQuote: "Parler de mon projet",
     openMenu: "Ouvrir le menu",
     call: "Appeler",
   },
