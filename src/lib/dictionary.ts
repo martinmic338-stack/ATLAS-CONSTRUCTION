@@ -31,6 +31,8 @@ export type Dictionary = {
     description: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    detailLine: string;
+    detailLocation: string;
   };
   trust: {
     sectorShort: string;
@@ -41,6 +43,9 @@ export type Dictionary = {
     statsYears: string;
     statsProjects: string;
     statsPeople: string;
+    rccm: string;
+    location: string;
+    contact: string;
   };
   intro: {
     cta: string;
@@ -52,6 +57,15 @@ export type Dictionary = {
     description: string;
     allServices: string;
     requestInfo: string;
+    view: string;
+  };
+  metierSection: {
+    eyebrow: string;
+    title: string;
+    highlight: string;
+    description: string;
+    statLabel: string;
+    statValue: string;
   };
   valuesSection: {
     eyebrow: string;
@@ -60,6 +74,14 @@ export type Dictionary = {
     description: string;
     values: Array<{ title: string; description: string }>;
   };
+  processSection: {
+    eyebrow: string;
+    title: string;
+    highlight: string;
+    description: string;
+    cta: string;
+    steps: Array<{ title: string; description: string }>;
+  };
   projectsSection: {
     eyebrow: string;
     title: string;
@@ -67,6 +89,7 @@ export type Dictionary = {
     suggestProject: string;
     illustrative: string;
     note: string;
+    viewProject: string;
   };
   contactSection: {
     eyebrow: string;

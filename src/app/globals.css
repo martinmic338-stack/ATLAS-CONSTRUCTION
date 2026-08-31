@@ -3,35 +3,41 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  /* Palette ATLAS CONSTRUCTION — corporate / BTP */
-  --color-ink-950: #0b0b0c;
-  --color-ink-900: #101012;
-  --color-ink-800: #18181b;
-  --color-ink-700: #27272c;
-  --color-ink-600: #3f3f46;
-  --color-ink-550: #46464e;
-  --color-ink-500: #51515a;
-  --color-ink-450: #6b6b76;
-  --color-ink-400: #7e7e8a;
-  --color-ink-300: #a8a8b2;
-  --color-ink-200: #e0e0e5;
-  --color-ink-100: #f1f1f3;
-  --color-ink-50: #f8f8f9;
+  /* Neutral scale — warm greys (background off-white #F7F7F5) */
+  --color-ink-950: #0b1220;
+  --color-ink-900: #0f1b2d;
+  --color-ink-800: #17233b;
+  --color-ink-700: #24334c;
+  --color-ink-600: #334155;
+  --color-ink-550: #3c4a5f;
+  --color-ink-500: #46566c;
+  --color-ink-450: #5b6b80;
+  --color-ink-400: #64748b;
+  --color-ink-300: #8896ab;
+  --color-ink-200: #c8d0dc;
+  --color-ink-100: #e6e9ec;
+  --color-ink-50: #f1f3f6;
 
-  /* Couleur d'accent — ajustez selon le logo du client */
-  --color-accent-300: #fbc063;
-  --color-accent-400: #f5a623;
-  --color-accent: #d97706;
-  --color-accent-600: #c05e00;
-  --color-accent-700: #9a4c00;
+  /* Surface / background */
+  --color-paper: #f7f7f5;
+  --color-surface: #ffffff;
+
+  /* Couleur d'accent — Terracotta / Copper (BTP modern industrial)
+     Utilisée de façon parcimonieuse : CTA, détails, liens actifs. */
+  --color-accent-200: #f2c9a8;
+  --color-accent-300: #e8a37a;
+  --color-accent-400: #d9854e;
+  --color-accent: #c76b35;
+  --color-accent-600: #a6572a;
+  --color-accent-700: #86441f;
 }
 
 :root {
   --background: #ffffff;
-  --foreground: #0b0b0c;
+  --foreground: #0b1220;
 }
 
 html {
@@ -56,6 +62,7 @@ body {
   h2,
   h3,
   h4 {
+    font-family: var(--font-display), var(--font-sans), sans-serif;
     text-wrap: balance;
   }
 }
@@ -63,6 +70,10 @@ body {
 @layer utilities {
   .container-site {
     @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply font-display text-[11px] font-semibold uppercase tracking-[0.3em];
   }
 }
 

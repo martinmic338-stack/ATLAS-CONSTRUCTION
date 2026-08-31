@@ -28,12 +28,14 @@ const en: Dictionary = {
   },
   hero: {
     tagline: "ATLAS CONSTRUCTION SARL",
-    titleLine1: "Building the future.",
-    titleAccent: "Every day.",
+    titleLine1: "Build today.",
+    titleAccent: "Construct for tomorrow.",
     description:
-      "ATLAS CONSTRUCTION SARL is active in the Building and Public Works sector in the Democratic Republic of the Congo.",
-    ctaPrimary: "Request a quote",
+      "A Building & Public Works company based in Bukavu, we deliver solid, precise and durable structures for individuals, companies and institutions.",
+    ctaPrimary: "Talk about my project",
     ctaSecondary: "Discover our services",
+    detailLine: "BUILDING & PUBLIC WORKS",
+    detailLocation: "BUKAVU — SOUTH KIVU",
   },
   trust: {
     sectorShort: "BTP",
@@ -44,46 +46,73 @@ const en: Dictionary = {
     statsYears: "Years of experience",
     statsProjects: "Projects delivered",
     statsPeople: "Employees & collaborators",
+    rccm: "CD/KIS/RCCM/25-A-00164",
+    location: "South Kivu, DRC",
+    contact: "Contact",
   },
   intro: {
-    cta: "Let's talk about your project",
+    cta: "Learn more",
   },
   servicesSection: {
     eyebrow: "Our Services",
     title: "Areas of expertise",
     highlight: "BTP",
     description:
-      "Building, public works, civil engineering and renovation: a set of capabilities suited to construction and infrastructure projects.",
+      "Building, public works, civil engineering and renovation: a structured set of capabilities, from core works to finishes.",
     allServices: "All our services",
     requestInfo: "Request information",
+    view: "View service",
+  },
+  metierSection: {
+    eyebrow: "Our craft",
+    title: "Spaces designed",
+    highlight: "to last.",
+    description:
+      "From design to handover, we apply rigorous methods and carefully selected materials to structures built for the long term.",
+    statLabel: "RCCM",
+    statValue: "CD/KIS/RCCM/25-A-00164",
   },
   valuesSection: {
-    eyebrow: "Our approach",
-    title: "An approach driven by",
-    highlight: "excellence",
+    eyebrow: "Why us",
+    title: "Why ATLAS",
+    highlight: "Construction?",
     description:
-      "Professionalism, quality, reliability and commitment guide the way we work on every project.",
+      "A serious, well-structured company close to its clients, guided by clear principles on every site.",
     values: [
       {
         title: "Professionalism",
         description:
-          "A rigorous, structured organization focused on the proper execution of every project.",
+          "A structured, rigorous approach, from study to delivery.",
       },
       {
         title: "Quality",
         description:
-          "Constant attention to the works delivered, from study to handover.",
+          "Constant attention to the quality of the works delivered.",
       },
       {
         title: "Reliability",
         description:
-          "A partner you can count on, over time and on the ground.",
+          "A relationship built on trust and meeting our commitments.",
       },
       {
-        title: "Commitment",
+        title: "Proximity",
         description:
-          "Announced deadlines and standards that are followed and met throughout the project.",
+          "A company based in Bukavu and close to its clients.",
       },
+    ],
+  },
+  processSection: {
+    eyebrow: "Process",
+    title: "How to work",
+    highlight: "with us",
+    description:
+      "A simple, clear journey, from the first discussion to the delivery of your project.",
+    cta: "Start a conversation",
+    steps: [
+      { title: "Exchange", description: "Present your project and needs." },
+      { title: "Analysis", description: "We assess feasibility and constraints." },
+      { title: "Proposal", description: "We provide a tailored solution." },
+      { title: "Delivery", description: "We move to execution, step by step." },
     ],
   },
   projectsSection: {
@@ -94,6 +123,7 @@ const en: Dictionary = {
     suggestProject: "Suggest a project",
     illustrative: "Illustrative",
     note: "Illustrative projects — the official list will be published after validation by ATLAS CONSTRUCTION.",
+    viewProject: "View project",
   },
   contactSection: {
     eyebrow: "Contact",
@@ -193,12 +223,12 @@ const en: Dictionary = {
         "A question, a project, a quote request? The easiest way is to reach us directly — we reply quickly.",
     },
     homeIntro: {
-      eyebrow: "About us",
-      title: "Building with",
-      highlight: "rigor.",
+      eyebrow: "About Atlas",
+      title: "A serious approach",
+      highlight: "to construction.",
       paragraphs: [
         "ATLAS CONSTRUCTION SARL is a company active in the Building and Public Works sector, based in Bukavu, in the province of South Kivu.",
-        "Our digital presence aims to clearly present our activity, capabilities and services to individuals, companies, organizations and partners looking for a professional BTP provider.",
+        "We support individuals, companies, organizations and partners in delivering construction and infrastructure projects, with a rigorous, quality-driven organization.",
       ],
     },
   },

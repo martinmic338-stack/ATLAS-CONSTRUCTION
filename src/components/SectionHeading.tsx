@@ -30,7 +30,7 @@ export default function SectionHeading({
       {eyebrow && (
         <p
           className={cn(
-            "flex items-center gap-3 font-mono text-xs uppercase tracking-[0.3em] text-accent",
+            "flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-accent",
             align === "center" && "justify-center",
           )}
         >
@@ -40,12 +40,16 @@ export default function SectionHeading({
       )}
       <h2
         className={cn(
-          "mt-4 text-3xl font-bold uppercase leading-[1.1] tracking-tight md:text-4xl lg:text-5xl",
+          "mt-4 text-3xl font-bold uppercase leading-[1.06] tracking-tight md:text-4xl lg:text-5xl",
           dark ? "text-white" : "text-ink-950",
         )}
       >
         {title}
-        {highlight && <span className="text-accent"> {highlight}</span>}
+        {highlight && (
+          <span className={dark ? "text-accent-200" : "text-accent"}>
+            {highlight}
+          </span>
+        )}
       </h2>
       {description && (
         <p

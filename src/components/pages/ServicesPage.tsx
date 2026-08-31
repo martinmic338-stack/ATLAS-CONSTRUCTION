@@ -38,7 +38,7 @@ export default function ServicesPage({ locale }: { locale: Locale }) {
 
       <section className="bg-ink-50/60 py-20 md:py-24">
         <div className="container-site">
-          <ServiceGrid large />
+          <ServiceGrid />
         </div>
       </section>
 

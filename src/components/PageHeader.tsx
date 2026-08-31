@@ -29,18 +29,18 @@ export default function PageHeader({
 
       <div className="container-site relative">
         <p
-          className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.3em] text-accent-400"
+          className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.3em] text-accent-200"
           style={{ animation: "fade-up 700ms ease-out both" }}
         >
-          <span className="h-px w-8 bg-accent" aria-hidden="true" />
+          <span className="h-px w-10 bg-accent" aria-hidden="true" />
           {eyebrow}
         </p>
         <h1
-          className="mt-5 max-w-3xl text-4xl font-bold uppercase leading-[1.05] tracking-tight text-white md:text-5xl lg:text-6xl"
+          className="mt-5 max-w-3xl text-4xl font-bold uppercase leading-[1.03] tracking-tight text-white md:text-5xl lg:text-6xl"
           style={{ animation: "fade-up 700ms 120ms ease-out both" }}
         >
           {title}
-          {highlight && <span className="text-accent"> {highlight}</span>}
+          {highlight && <span className="text-accent-200">{highlight}</span>}
         </h1>
         {description && (
           <p

@@ -43,7 +43,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </a>
       </AboutSection>
 
-      <section className="bg-ink-950 py-20 md:py-28">
+      <section className="bg-paper py-20 md:py-28">
         <div className="container-site">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
@@ -51,11 +51,10 @@ export default function HomePage({ locale }: { locale: Locale }) {
               title={dict.servicesSection.title}
               highlight={dict.servicesSection.highlight}
               description={dict.servicesSection.description}
-              dark
             />
             <a
               href={path("/services")}
-              className="group inline-flex shrink-0 items-center gap-2 font-mono text-xs uppercase tracking-[0.22em] text-accent transition-colors hover:text-accent-300"
+              className="group inline-flex shrink-0 items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent transition-colors hover:text-accent-600"
             >
               {dict.servicesSection.allServices}
               <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
